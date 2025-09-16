@@ -1,0 +1,1 @@
+# SIH-project---Smart-Curriculum-Activity-Attendance-App
